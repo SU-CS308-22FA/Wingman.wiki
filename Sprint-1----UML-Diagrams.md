@@ -1,6 +1,4 @@
-<p align="center">
-## Sprint 1 - UML Diagrams - Group 29
-</p>
+# Sprint 1 - UML Diagrams - Team 29 - Wingman
 
 ### Deniz Can Gezgin
 
