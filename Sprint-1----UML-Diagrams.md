@@ -1,5 +1,9 @@
 # Sprint 1 - UML Diagrams - Team 29 - Wingman
 
+## Use Case Diagram 
+
+![SPR1_UseCaseDiagram](https://user-images.githubusercontent.com/65079940/203394293-360a6c3e-bc32-4a12-a126-8aba061fe411.png)
+
 ### Deniz Can Gezgin
 
 **User story #26** - As a user (TFF Admin), I want to see the list of the teams and small information about their statistics so that I can use this information on assignment process and see the compact information about the teams.
